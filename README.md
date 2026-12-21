@@ -1,10 +1,12 @@
 # Sales Order Monitor
 
-A simple web-based dashboard developed for the Harrisons Sabah IT Executive Assessment. It allows users to monitor overall sales order figures and browse orders using search, site, and status filters.
+A responsive, read-only dashboard developed for the Harrisons Sabah IT Executive Assessment. It shows sales order totals and lets users browse orders using search, site, and status filters.
 
 The dashboard retrieves data from the assessment's fictional, read-only REST API. It does not store, create, or modify any order data.
 
 **Live Demo:** [Sales Order Monitor](https://brandonvalentine23.github.io/IT-Executive-Assessment-Sales-Order-Monitoring/)
+
+![Sales Order Monitor dashboard showing fictional assessment orders](docs/screenshots/sales-order-dashboard.png)
 
 ## Features
 
